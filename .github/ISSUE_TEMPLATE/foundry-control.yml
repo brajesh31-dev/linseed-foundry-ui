@@ -1,0 +1,22 @@
+name: Workshop control issue
+description: Report an allocation, tally, tolerance, gallery or package problem.
+title: "[Bug]: "
+body:
+  - type: dropdown
+    id: instrument
+    attributes:
+      label: Instrument
+      options:
+        - Allocation Balance
+        - Specimen Tally
+        - Tolerance Gauge
+        - Gallery or package
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction and expected result
+      description: Include version, browser, input mode, exact numeric values and reduced-motion setting.
+    validations:
+      required: true
