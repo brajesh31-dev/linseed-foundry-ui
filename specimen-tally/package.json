@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/linseed-foundry-ui-specimen-tally",
+  "version": "1.0.0",
+  "description": "Undoable three-outcome inspection tally",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/linseed-foundry-ui.git",
+    "directory": "specimen-tally"
+  },
+  "exports": {
+    ".": "./specimen-tally.js"
+  },
+  "files": [
+    "specimen-tally.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  }
+}
