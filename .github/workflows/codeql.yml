@@ -1,0 +1,40 @@
+name: CodeQL security analysis
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '23 3 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+  security-events: write
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [javascript-typescript]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@819595899d1cfe1cc8699600736abce75d59edb3
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: none
+      - name: Analyze
+        uses: github/codeql-action/analyze@819595899d1cfe1cc8699600736abce75d59edb3
+        with:
+          category: /language:${{ matrix.language }}
+      - name: Record commit-scoped verification summary
+        if: always()
+        env:
+          JOB_RESULT: ${{ job.status }}
+        run: |
+          printf '### Verification result\n\n- Commit: `%s`\n- Job: `%s`\n- Result: **%s**\n' "$GITHUB_SHA" "$GITHUB_JOB" "$JOB_RESULT" >> "$GITHUB_STEP_SUMMARY"
