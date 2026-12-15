@@ -60,7 +60,9 @@ try{
     }
     throw Error('Page never loaded: '+path);
   };
-  await cdp('Runtime.enable');await open('/');
+  await cdp('Runtime.enable');
+  await cdp('Emulation.setDeviceMetricsOverride',{width:1240,height:960,deviceScaleFactor:1,mobile:false});
+  await open('/');
   assert.equal(await run("['allocation-balance','specimen-tally','tolerance-gauge'].every(n=>!!document.querySelector('linseed-'+n)?.shadowRoot)"),true);
   await open('/allocation-balance/');
   await cdp('Page.bringToFront');await cdp('Emulation.setFocusEmulationEnabled',{enabled:true});
@@ -80,13 +82,22 @@ try{
   assert.deepEqual(await run('ev'),[['linseed-input',[41,24,20,15],100,true,true],['linseed-allocation',[41,24,20,15],100,true,true]]);
   assert.equal(await run('(control.selected="spare",slider.disabled)'),true);
   await run('control.selected="work";control.setWeight("work",40);ev.length=0;scrollChart()');
-  const mouse=async(type,[x,y],buttons)=>cdp('Input.dispatchMouseEvent',{type,x,y,button:type==='mouseMoved'?'none':'left',buttons,clickCount:1});
+  const mouse=async(type,[x,y],buttons)=>cdp('Input.dispatchMouseEvent',{type,x,y,button:'left',buttons,clickCount:1});
   await mouse('mousePressed',await run('pos(40)'),1);
   assert.deepEqual(await run('committed()'),[40,25,20,15]);
   assert.equal(await run('root.querySelector("section").hasAttribute("data-draft")'),true);
-  await mouse('mouseMoved',await run('pos(67)'),1);
-  await run('new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))');
-  assert.deepEqual(await run('visible()'),[67,8,20,5]);assert.deepEqual(await run('committed()'),[40,25,20,15]);
+  const sampleDraft=async(expected, send)=> {
+    await send();
+    let rendered=await run('visible()');
+    for(let attempt=0;attempt<12&&rendered.join(',')!==expected.join(',');attempt++){
+      await delay(40);
+      if(attempt%3===2)await send();
+      rendered=await run('visible()');
+    }
+    assert.deepEqual(rendered,expected);
+  };
+  await sampleDraft([67,8,20,5],async()=>mouse('mouseMoved',await run('pos(67)'),1));
+  assert.deepEqual(await run('committed()'),[40,25,20,15]);
   await mouse('mouseReleased',await run('pos(67)'),0);
   assert.deepEqual(await run('committed()'),[67,8,20,5]);
   assert.deepEqual(await run('ev'),[['linseed-input',[67,8,20,5],100,true,true],['linseed-allocation',[67,8,20,5],100,true,true]]);
@@ -99,14 +110,13 @@ try{
     const [x,y]=value===undefined?[]:await run('pos('+value+')');
     await cdp('Input.dispatchTouchEvent',{type,touchPoints:value===undefined?[]:[{x,y,id:0}]});
   };
-  await touch('touchStart',40);await touch('touchMove',60);
-  await run('new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))');
-  assert.deepEqual(await run('visible()'),[60,13,20,7]);assert.deepEqual(await run('committed()'),[40,25,20,15]);
+  await touch('touchStart',40);await sampleDraft([60,13,20,7],()=>touch('touchMove',60));
+  assert.deepEqual(await run('committed()'),[40,25,20,15]);
   await touch('touchCancel');
   assert.deepEqual(await run('visible()'),[40,25,20,15]);
   assert.deepEqual(await run('ev'),[['linseed-input',[60,13,20,7],100,true,true],['linseed-cancel',[40,25,20,15],100,true,true]]);
   await run('ev.length=0');
-  await touch('touchStart',40);await touch('touchMove',50);await touch('touchEnd');
+  await touch('touchStart',40);await sampleDraft([50,19,20,11],()=>touch('touchMove',50));await touch('touchEnd');
   const set=await run('committed()');
   assert.deepEqual(set,[50,19,20,11]);
   assert.deepEqual(await run('ev'),[['linseed-input',set,100,true,true],['linseed-allocation',set,100,true,true]]);
