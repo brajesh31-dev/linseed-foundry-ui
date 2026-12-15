@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/linseed-foundry-ui-tolerance-gauge",
+  "version": "1.0.0",
+  "description": "Inclusive decimal tolerance checker",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/linseed-foundry-ui.git",
+    "directory": "tolerance-gauge"
+  },
+  "exports": {
+    ".": "./tolerance-gauge.js"
+  },
+  "files": [
+    "tolerance-gauge.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  }
+}
