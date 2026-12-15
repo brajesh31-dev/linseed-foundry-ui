@@ -1,6 +1,18 @@
 # Linseed Foundry UI
 
+![Original brass balance and etched wood-grain workshop plate](assets/balance-study.svg)
+
 A workshop of browser-native controls and original brass, slate and oiled-wood artwork. Three components are available: Allocation Balance, Specimen Tally, and Tolerance Gauge. The illustrations do not run physical equipment.
+
+[Live gallery](https://brajesh31-dev.github.io/linseed-foundry-ui/) · [Architecture](docs/ARCHITECTURE.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Release guide](RELEASE.md)
+
+## Contents
+
+- [Run locally](#run-locally)
+- [Allocate a fixed total](#allocate-a-fixed-total)
+- [Count specimens](#count-specimens)
+- [Check a tolerance](#check-a-tolerance)
+- [Install from GitHub Packages](#install-from-github-packages)
 
 ## Run locally
 
@@ -44,3 +56,15 @@ CHROME_PATH=/path/to/chromium npm run test:browser
 Install checks work on local tarballs without network access. No hosted release or registry publication is available.
 
 [Architecture](./docs/ARCHITECTURE.md) · [Accessibility](./docs/ACCESSIBILITY.md) · [Project notice](./NOTICE.md) · [MIT license](./LICENSE)
+
+## Install from GitHub Packages
+
+Authenticate the `@brajesh31-dev` namespace for GitHub Packages, then install an independent browser module:
+
+~~~sh
+npm install @brajesh31-dev/linseed-foundry-ui-allocation-balance
+npm install @brajesh31-dev/linseed-foundry-ui-specimen-tally
+npm install @brajesh31-dev/linseed-foundry-ui-tolerance-gauge
+~~~
+
+The umbrella package `@brajesh31-dev/linseed-foundry-ui` imports all three. Import browser modules client-side. GitHub Packages does not imply publication to public npm.
