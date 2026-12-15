@@ -1,0 +1,632 @@
+Checklist,Entry,Candidate,Decision,Linseed evidence or scope
+Master,1,README.md,Improve,README.md
+Master,2,LICENSE,Keep,LICENSE
+Master,3,SECURITY.md,Keep,SECURITY.md
+Master,4,CONTRIBUTING.md,Keep,CONTRIBUTING.md
+Master,5,CODE_OF_CONDUCT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,6,CHANGELOG.md,Keep,CHANGELOG.md
+Master,7,SUPPORT.md,Add,SUPPORT.md
+Master,8,ROADMAP.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,9,AUTHORS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,10,CONTRIBUTORS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,11,MAINTAINERS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,12,GOVERNANCE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,13,CREDITS.md,Keep,NOTICE.md
+Master,14,NOTICE,Keep,NOTICE.md
+Master,15,THIRD_PARTY_NOTICES.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,16,CITATION.cff,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,17,ACCESSIBILITY.md,Keep,docs/ACCESSIBILITY.md
+Master,18,PRIVACY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,19,DISCLAIMER.md,Keep,SECURITY.md
+Master,20,COMPATIBILITY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,21,VERSION,Keep,package.json
+Master,22,INSTALL.md,Improve,README.md
+Master,23,QUICKSTART.md,Improve,README.md
+Master,24,.gitignore,Keep,.gitignore
+Master,25,.gitattributes,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,26,.editorconfig,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,27,.env.example,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,28,.env.test.example,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,29,.prettierrc.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,30,.prettierignore,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,31,eslint.config.js,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,32,tsconfig.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,33,tsconfig.build.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,34,jsconfig.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,35,.markdownlint.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,36,.yamllint.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,37,.stylelintrc.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,38,commitlint.config.js,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,39,.lintstagedrc.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,40,.npmrc,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,41,.npmignore,Keep,package.json
+Master,42,.nvmrc,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,43,.node-version,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,44,.python-version,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,45,.dockerignore,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,46,.mailmap,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,47,.pre-commit-config.yaml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,48,.vscode/settings.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,49,.vscode/extensions.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,50,.vscode/launch.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,51,.vscode/tasks.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,52,.github/CODEOWNERS,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,53,.github/FUNDING.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,54,.github/dependabot.yml,Keep,.github/dependabot.yml
+Master,55,.github/renovate.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,56,.github/PULL_REQUEST_TEMPLATE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,57,.github/ISSUE_TEMPLATE/config.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,58,.github/ISSUE_TEMPLATE/bug_report.yml,Keep,.github/ISSUE_TEMPLATE/foundry-control.yml
+Master,59,.github/ISSUE_TEMPLATE/feature_request.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,60,.github/ISSUE_TEMPLATE/documentation.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,61,.github/ISSUE_TEMPLATE/performance.yml,Keep,.github/ISSUE_TEMPLATE/foundry-control.yml
+Master,62,.github/ISSUE_TEMPLATE/accessibility.yml,Add,.github/ISSUE_TEMPLATE/accessibility.yml
+Master,63,.github/ISSUE_TEMPLATE/question.yml,Keep,.github/ISSUE_TEMPLATE/foundry-control.yml
+Master,64,.github/ISSUE_TEMPLATE/enhancement.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,65,.github/labeler.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,66,.github/release.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,67,.github/labels.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,68,.github/copilot-instructions.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,69,.github/DISCUSSION_TEMPLATE/ideas.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,70,.github/DISCUSSION_TEMPLATE/q-and-a.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,71,docs/README.md,Improve,README.md
+Master,72,docs/OVERVIEW.md,Improve,README.md
+Master,73,docs/FEATURES.md,Improve,README.md
+Master,74,docs/GETTING_STARTED.md,Improve,README.md
+Master,75,docs/INSTALLATION.md,Improve,README.md
+Master,76,docs/QUICK_START.md,Improve,README.md
+Master,77,docs/USAGE.md,Improve,README.md
+Master,78,docs/CONFIGURATION.md,Improve,README.md
+Master,79,docs/REQUIREMENTS.md,Keep,package.json
+Master,80,docs/FAQ.md,Add,SUPPORT.md
+Master,81,docs/TROUBLESHOOTING.md,Add,SUPPORT.md
+Master,82,docs/GLOSSARY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,83,docs/LIMITATIONS.md,Improve,README.md
+Master,84,docs/KNOWN_ISSUES.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,85,docs/COMPATIBILITY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,86,docs/architecture/ARCHITECTURE.md,Keep,docs/ARCHITECTURE.md
+Master,87,docs/architecture/SYSTEM_DESIGN.md,Keep,docs/ARCHITECTURE.md
+Master,88,docs/architecture/PROJECT_STRUCTURE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,89,docs/architecture/DATA_FLOW.md,Keep,docs/ARCHITECTURE.md
+Master,90,docs/architecture/COMPONENT_DIAGRAM.md,Keep,docs/ARCHITECTURE.md
+Master,91,docs/architecture/SEQUENCE_DIAGRAMS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,92,docs/architecture/DESIGN_PATTERNS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,93,docs/architecture/TECHNOLOGY_STACK.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,94,docs/architecture/DEPENDENCIES.md,Keep,package.json
+Master,95,docs/architecture/DATABASE_SCHEMA.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,96,docs/architecture/STATE_MANAGEMENT.md,Keep,docs/ARCHITECTURE.md
+Master,97,docs/architecture/INTEGRATIONS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,98,docs/architecture/SCALABILITY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,99,docs/architecture/TRADE_OFFS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,100,docs/adr/README.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,101,docs/adr/0001-initial-architecture.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,102,docs/adr/template.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,103,docs/development/DEVELOPMENT.md,Keep,CONTRIBUTING.md
+Master,104,docs/development/LOCAL_SETUP.md,Keep,CONTRIBUTING.md
+Master,105,docs/development/CODING_STANDARDS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,106,docs/development/STYLE_GUIDE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,107,docs/development/BRANCHING_STRATEGY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,108,docs/development/COMMIT_CONVENTIONS.md,Keep,CONTRIBUTING.md
+Master,109,docs/development/BUILD_PROCESS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,110,docs/development/DEBUGGING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,111,docs/development/ENVIRONMENT_VARIABLES.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,112,docs/development/DEPENDENCY_MANAGEMENT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,113,docs/development/CODE_REVIEW.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,114,docs/development/WORKFLOWS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,115,docs/development/AUTOMATION.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,116,docs/development/MAINTENANCE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,117,docs/development/EXTENDING_THE_PROJECT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,118,docs/api/README.md,Improve,README.md
+Master,119,docs/api/API_REFERENCE.md,Improve,README.md
+Master,120,docs/api/ENDPOINTS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,121,docs/api/AUTHENTICATION.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,122,docs/api/AUTHORIZATION.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,123,docs/api/ERROR_CODES.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,124,docs/api/RATE_LIMITS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,125,docs/api/REQUEST_EXAMPLES.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,126,docs/api/RESPONSE_EXAMPLES.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,127,docs/api/WEBHOOKS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,128,docs/api/VERSIONING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,129,docs/api/SDK.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,130,docs/api/openapi.yaml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,131,docs/design/DESIGN_SYSTEM.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,132,docs/design/COMPONENTS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,133,docs/design/DESIGN_TOKENS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,134,docs/design/COLOR_PALETTE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,135,docs/design/TYPOGRAPHY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,136,docs/design/SPACING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,137,docs/design/ANIMATIONS.md,Keep,docs/ACCESSIBILITY.md
+Master,138,docs/design/THEMING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,139,docs/design/RESPONSIVE_DESIGN.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,140,docs/design/ACCESSIBILITY.md,Keep,docs/ACCESSIBILITY.md
+Master,141,docs/design/KEYBOARD_NAVIGATION.md,Keep,docs/ACCESSIBILITY.md
+Master,142,docs/design/BROWSER_SUPPORT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,143,docs/design/ICONOGRAPHY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,144,docs/design/BRAND_GUIDELINES.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,145,docs/design/COMPONENT_USAGE.md,Improve,README.md
+Master,146,docs/design/CUSTOMIZATION.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,147,docs/design/USER_EXPERIENCE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,148,docs/security/SECURITY_ARCHITECTURE.md,Keep,SECURITY.md
+Master,149,docs/security/THREAT_MODEL.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,150,docs/security/VULNERABILITY_REPORTING.md,Keep,SECURITY.md
+Master,151,docs/security/SECURITY_CHECKLIST.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,152,docs/security/SECURITY_HARDENING.md,Keep,SECURITY.md
+Master,153,docs/security/SECRET_MANAGEMENT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,154,docs/security/DATA_PROTECTION.md,Keep,SECURITY.md
+Master,155,docs/security/INCIDENT_RESPONSE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,156,docs/security/SECURITY_TESTING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,157,docs/security/DEPENDENCY_SECURITY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,158,docs/security/SUPPLY_CHAIN_SECURITY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,159,docs/security/PERMISSIONS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,160,docs/security/SECURITY_ADVISORIES.md,Keep,SECURITY.md
+Master,161,docs/legal/LICENSE_POLICY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,162,docs/legal/COMPLIANCE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,163,.github/codeql/codeql-config.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,164,.gitleaks.toml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,165,.trivyignore,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,166,.semgrep.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,167,.osv-scanner.toml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,168,sbom.spdx.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,169,sbom.cyclonedx.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,170,public/.well-known/security.txt,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,171,tests/unit/,Keep,tests/allocation.test.mjs
+Master,172,tests/integration/,Keep,tests/chromium.mjs
+Master,173,tests/e2e/,Keep,tests/chromium.mjs
+Master,174,tests/component/,Keep,tests/chromium.mjs
+Master,175,tests/api/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,176,tests/security/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,177,tests/performance/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,178,tests/accessibility/,Keep,tests/chromium.mjs
+Master,179,tests/visual/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,180,tests/regression/,Keep,tests/allocation.test.mjs
+Master,181,tests/smoke/,Keep,tests/chromium.mjs
+Master,182,tests/sanity/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,183,tests/compatibility/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,184,tests/responsive/,Keep,tests/chromium.mjs
+Master,185,tests/load/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,186,tests/stress/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,187,tests/contract/,Keep,tests/contracts.test.mjs
+Master,188,tests/property/,Keep,tests/allocation.test.mjs
+Master,189,tests/mutation/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,190,tests/fuzz/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,191,tests/snapshot/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,192,tests/fixtures/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,193,tests/mocks/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,194,tests/helpers/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,195,tests/benchmarks/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,196,tests/installation/,Keep,tests/packages.mjs
+Master,197,tests/package/,Keep,tests/packages.mjs
+Master,198,tests/deployment/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,199,tests/README.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,200,tests/setup.ts,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,201,tests/global-setup.ts,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,202,tests/global-teardown.ts,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,203,vitest.config.ts,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,204,jest.config.js,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,205,playwright.config.ts,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,206,cypress.config.ts,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,207,pytest.ini,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,208,tox.ini,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,209,.coveragerc,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,210,codecov.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,211,stryker.config.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,212,.lighthouserc.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,213,tests/load/k6.config.js,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,214,tests/load/artillery.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,215,sonar-project.properties,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,216,docs/testing/TESTING.md,Improve,README.md
+Master,217,docs/testing/TEST_STRATEGY.md,Improve,README.md
+Master,218,docs/testing/TEST_PLAN.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,219,docs/testing/TEST_CASES.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,220,docs/testing/TEST_COVERAGE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,221,docs/testing/QUALITY_ASSURANCE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,222,docs/testing/BROWSER_TESTING.md,Keep,tests/chromium.mjs
+Master,223,docs/testing/PERFORMANCE_TESTING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,224,docs/testing/ACCESSIBILITY_TESTING.md,Keep,tests/chromium.mjs
+Master,225,docs/testing/REGRESSION_TESTING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,226,docs/testing/BENCHMARKS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,227,docs/testing/ACCEPTANCE_CRITERIA.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,228,docs/testing/VERIFICATION.md,Improve,README.md
+Master,229,ci.yml,Keep,.github/workflows/pages.yml
+Master,230,cd.yml,Keep,.github/workflows/pages.yml
+Master,231,build.yml,Keep,.github/workflows/pages.yml
+Master,232,lint.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,233,format.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,234,typecheck.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,235,unit-tests.yml,Keep,.github/workflows/pages.yml
+Master,236,integration-tests.yml,Keep,.github/workflows/pages.yml
+Master,237,e2e-tests.yml,Keep,.github/workflows/pages.yml
+Master,238,browser-tests.yml,Keep,.github/workflows/pages.yml
+Master,239,coverage.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,240,accessibility.yml,Keep,.github/workflows/pages.yml
+Master,241,visual-regression.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,242,performance.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,243,lighthouse.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,244,benchmark.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,245,codeql.yml,Keep,.github/workflows/codeql.yml
+Master,246,security.yml,Keep,.github/workflows/content-security.yml
+Master,247,dependency-review.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,248,secret-scanning.yml,Keep,.github/workflows/content-security.yml
+Master,249,vulnerability-scan.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,250,license-check.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,251,sbom.yml,Keep,.github/workflows/content-security.yml
+Master,252,release.yml,Keep,.github/workflows/release.yml
+Master,253,release-drafter.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,254,publish-npm.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,255,publish-pypi.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,256,publish-jsr.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,257,publish-docker.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,258,publish-github-packages.yml,Keep,.github/workflows/github-packages.yml
+Master,259,deploy-pages.yml,Keep,.github/workflows/pages.yml
+Master,260,deploy-production.yml,Keep,.github/workflows/pages.yml
+Master,261,deploy-preview.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,262,docs.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,263,storybook.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,264,link-check.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,265,markdown-check.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,266,spellcheck.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,267,pr-validation.yml,Keep,.github/workflows/pages.yml
+Master,268,labeler.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,269,stale.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,270,auto-merge.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,271,cleanup.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,272,health-check.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,273,package-validation.yml,Keep,.github/workflows/pages.yml
+Master,274,cross-platform.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,275,provenance.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,276,rollback.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,277,scheduled-audit.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,278,post-deployment-tests.yml,Keep,.github/workflows/verify-github-cdn.yml
+Master,279,package.json,Keep,package.json
+Master,280,package-lock.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,281,pnpm-lock.yaml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,282,yarn.lock,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,283,bun.lock,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,284,pnpm-workspace.yaml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,285,vite.config.ts,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,286,webpack.config.js,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,287,rollup.config.js,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,288,tsup.config.ts,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,289,babel.config.js,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,290,postcss.config.js,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,291,tailwind.config.js,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,292,next.config.js,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,293,astro.config.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,294,turbo.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,295,nx.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,296,Makefile,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,297,pyproject.toml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,298,requirements.txt,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,299,requirements-dev.txt,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,300,uv.lock,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,301,Cargo.toml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,302,Cargo.lock,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,303,go.mod,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,304,go.sum,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,305,pom.xml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,306,build.gradle,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,307,jsr.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,308,deno.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,309,RELEASING.md,Keep,RELEASE.md
+Master,310,MIGRATION.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,311,UPGRADING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,312,DEPRECATION.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,313,docs/releases/RELEASE_PROCESS.md,Keep,RELEASE.md
+Master,314,docs/releases/RELEASE_CHECKLIST.md,Keep,RELEASE.md
+Master,315,docs/releases/VERSIONING.md,Keep,RELEASE.md
+Master,316,docs/releases/DISTRIBUTION.md,Keep,RELEASE.md
+Master,317,docs/releases/PUBLISHING_NPM.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,318,docs/releases/PUBLISHING_PYPI.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,319,docs/releases/PUBLISHING_JSR.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,320,docs/releases/PUBLISHING_DOCKER.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,321,docs/releases/GITHUB_RELEASES.md,Keep,RELEASE.md
+Master,322,docs/releases/ROLLBACK.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,323,docs/releases/BACKWARD_COMPATIBILITY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,324,.changeset/config.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,325,.changeset/README.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,326,.releaserc.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,327,release-please-config.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,328,.release-please-manifest.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,329,.github/release-drafter.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,330,.goreleaser.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,331,docs/releases/ARTIFACT_SIGNING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,332,docs/releases/PROVENANCE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,333,Dockerfile,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,334,Dockerfile.dev,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,335,compose.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,336,compose.prod.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,337,vercel.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,338,netlify.toml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,339,render.yaml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,340,railway.toml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,341,fly.toml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,342,wrangler.toml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,343,nginx.conf,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,344,Caddyfile,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,345,Procfile,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,346,public/CNAME,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,347,public/.nojekyll,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,348,.devcontainer/devcontainer.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,349,.devcontainer/Dockerfile,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,350,infra/terraform/main.tf,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,351,infra/terraform/variables.tf,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,352,infra/terraform/outputs.tf,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,353,infra/kubernetes/deployment.yaml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,354,infra/kubernetes/service.yaml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,355,infra/kubernetes/ingress.yaml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,356,infra/kubernetes/configmap.yaml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,357,infra/helm/Chart.yaml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,358,infra/helm/values.yaml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,359,docs/deployment/DEPLOYMENT.md,Keep,.github/workflows/pages.yml
+Master,360,docs/deployment/GITHUB_PAGES.md,Keep,.github/workflows/pages.yml
+Master,361,docs/deployment/DOCKER.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,362,docs/deployment/CLOUD_DEPLOYMENT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,363,docs/deployment/PRODUCTION_SETUP.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,364,docs/deployment/CI_CD.md,Keep,.github/workflows/pages.yml
+Master,365,docs/deployment/DISASTER_RECOVERY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,366,docs/deployment/BACKUP_RESTORE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,367,docs/deployment/MONITORING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,368,docs/deployment/HEALTH_CHECKS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,369,public/robots.txt,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,370,public/sitemap.xml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,371,public/manifest.webmanifest,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,372,public/favicon.ico,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,373,public/favicon.svg,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,374,public/apple-touch-icon.png,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,375,public/og-image.png,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,376,public/twitter-card.png,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,377,public/404.html,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,378,public/llms.txt,Keep,llms.txt
+Master,379,public/llms-full.txt,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,380,public/humans.txt,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,381,public/.well-known/assetlinks.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,382,assets/branding/logo.svg,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,383,assets/branding/logo-dark.svg,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,384,assets/branding/logo-light.svg,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,385,assets/branding/banner.png,Keep,assets/balance-study.svg
+Master,386,assets/branding/social-preview.png,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,387,assets/branding/brand-kit.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,388,docs/marketing/SEO.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,389,docs/marketing/KEYWORDS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,390,docs/marketing/PROJECT_DESCRIPTION.md,Improve,README.md
+Master,391,docs/marketing/ANNOUNCEMENT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,392,docs/marketing/SHOWCASE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,393,docs/marketing/PRESS_KIT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,394,scripts/README.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,395,scripts/setup.sh,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,396,scripts/setup.ps1,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,397,scripts/bootstrap.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,398,scripts/build.mjs,Keep,tools/build.mjs
+Master,399,scripts/test.mjs,Improve,README.md
+Master,400,scripts/lint.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,401,scripts/format.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,402,scripts/clean.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,403,scripts/validate.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,404,scripts/release.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,405,scripts/publish.mjs,Keep,.github/workflows/release.yml
+Master,406,scripts/deploy.mjs,Keep,.github/workflows/pages.yml
+Master,407,scripts/rollback.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,408,scripts/generate-docs.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,409,scripts/generate-changelog.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,410,scripts/generate-sitemap.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,411,scripts/generate-sbom.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,412,scripts/check-links.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,413,scripts/check-dependencies.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,414,scripts/check-licenses.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,415,scripts/check-accessibility.mjs,Keep,tests/chromium.mjs
+Master,416,scripts/check-performance.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,417,scripts/verify-build.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,418,scripts/verify-package.mjs,Keep,tests/packages.mjs
+Master,419,scripts/verify-deployment.mjs,Keep,.github/workflows/verify-github-cdn.yml
+Master,420,scripts/verify-repository.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,421,scripts/health-check.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,422,scripts/backup.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,423,scripts/restore.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,424,scripts/update-metadata.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,425,scripts/benchmark.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,426,examples/README.md,Improve,README.md
+Master,427,examples/basic/,Improve,README.md
+Master,428,examples/advanced/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,429,examples/react/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,430,examples/vue/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,431,examples/angular/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,432,examples/svelte/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,433,examples/nextjs/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,434,examples/vanilla-js/,Improve,README.md
+Master,435,examples/typescript/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,436,examples/custom-theme/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,437,examples/integrations/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,438,examples/full-application/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,439,playground/README.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,440,playground/,Keep,index.html
+Master,441,demo/,Keep,index.html
+Master,442,showcase/,Keep,index.html
+Master,443,.storybook/main.ts,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,444,.storybook/preview.ts,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,445,.storybook/manager.ts,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,446,stories/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,447,templates/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,448,starter-kits/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,449,docs/performance/PERFORMANCE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,450,docs/performance/OPTIMIZATION.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,451,docs/performance/BUNDLE_SIZE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,452,docs/performance/MEMORY_USAGE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,453,docs/performance/CACHING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,454,docs/performance/CORE_WEB_VITALS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,455,docs/performance/PERFORMANCE_BUDGET.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,456,docs/operations/OBSERVABILITY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,457,docs/operations/LOGGING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,458,docs/operations/ALERTING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,459,docs/operations/ERROR_HANDLING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,460,docs/operations/SERVICE_LEVEL_OBJECTIVES.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,461,docs/operations/RUNBOOK.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,462,monitoring/prometheus.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,463,monitoring/alertmanager.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,464,monitoring/grafana/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,465,monitoring/opentelemetry.yaml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,466,size-limit.config.js,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,467,bundlesize.config.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,468,benchmarks/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,469,performance-budget.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,470,reports/README.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,471,reports/CODE_AUDIT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,472,reports/SECURITY_AUDIT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,473,reports/DEPENDENCY_AUDIT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,474,reports/LICENSE_AUDIT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,475,reports/ACCESSIBILITY_AUDIT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,476,reports/PERFORMANCE_AUDIT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,477,reports/BROWSER_AUDIT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,478,reports/RESPONSIVE_AUDIT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,479,reports/SEO_AUDIT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,480,reports/TEST_REPORT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,481,reports/COVERAGE_REPORT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,482,reports/BUILD_REPORT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,483,reports/DEPLOYMENT_REPORT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,484,reports/PACKAGE_VALIDATION.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,485,reports/COMPATIBILITY_REPORT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,486,reports/RELEASE_VERIFICATION.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,487,reports/REPOSITORY_HEALTH.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,488,reports/FINAL_VERIFICATION.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,489,reports/QUALITY_SCORECARD.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,490,docs/community/COMMUNITY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,491,docs/community/CONTRIBUTOR_GUIDE.md,Keep,CONTRIBUTING.md
+Master,492,docs/community/MAINTAINER_GUIDE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,493,docs/community/FEATURE_PROPOSALS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,494,docs/community/DECISION_PROCESS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,495,docs/project/PROJECT_PLAN.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,496,docs/project/MILESTONES.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,497,docs/project/REQUIREMENTS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,498,docs/project/RISK_REGISTER.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,499,docs/project/TECHNICAL_DEBT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,500,docs/project/FUTURE_ENHANCEMENTS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,501,docs/project/SUCCESS_CRITERIA.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,502,docs/project/PROJECT_STATUS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,503,MODEL_CARD.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,504,DATASET_CARD.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,505,docs/ml/METHODOLOGY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,506,docs/ml/DATA_PREPROCESSING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,507,docs/ml/FEATURE_ENGINEERING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,508,docs/ml/MODEL_ARCHITECTURE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,509,docs/ml/TRAINING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,510,docs/ml/EVALUATION.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,511,docs/ml/REPRODUCIBILITY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,512,docs/ml/EXPERIMENTS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,513,docs/ml/ETHICAL_CONSIDERATIONS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,514,docs/ml/MODEL_LIMITATIONS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,515,docs/ml/INFERENCE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,516,data/README.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,517,models/README.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,518,notebooks/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,519,experiments/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,520,configs/training.yaml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,521,configs/inference.yaml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,522,dvc.yaml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,523,dvc.lock,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,524,params.yaml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Master,525,tests/ml/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,1,docs/DESIGN_SYSTEM.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,2,docs/INTERACTION_SPEC.md,Keep,docs/ARCHITECTURE.md
+Expanded,3,docs/ASSET_PIPELINE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,4,docs/BROWSER_SUPPORT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,5,docs/PERFORMANCE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,6,docs/BUNDLE_BUDGET.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,7,docs/ERROR_REFERENCE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,8,docs/CONFIG_REFERENCE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,9,docs/SCHEMA_EVOLUTION.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,10,docs/LOCALIZATION.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,11,docs/DATA_RETENTION.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,12,docs/BACKUP_RESTORE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,13,docs/INCIDENT_RESPONSE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,14,docs/RESPONSIBLE_USE.md,Keep,SECURITY.md
+Expanded,15,"docs/MODEL_CARD.md, docs/DATASET_CARD.md",Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,16,docs/REPRODUCIBILITY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,17,openapi.yaml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,18,schemas/*.schema.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,19,custom-elements.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,20,*.d.ts,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,21,"registry.json, r/*.json",Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,22,components/<name>/README.md,Keep,allocation-balance/README.md
+Expanded,23,man/ or shell completions,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,24,"SHA256SUMS, sbom.spdx.json",Keep,.github/workflows/release.yml
+Expanded,25,"public/robots.txt, public/sitemap.xml",Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,26,"public/site.webmanifest, public icons",Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,27,.github/ISSUE_TEMPLATE/accessibility.yml,Add,.github/ISSUE_TEMPLATE/accessibility.yml
+Expanded,28,.github/ISSUE_TEMPLATE/performance.yml,Keep,.github/ISSUE_TEMPLATE/foundry-control.yml
+Expanded,29,.github/ISSUE_TEMPLATE/documentation.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,30,.github/ISSUE_TEMPLATE/integration.yml,Keep,.github/ISSUE_TEMPLATE/foundry-control.yml
+Expanded,31,.github/release.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,32,.github/labels.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,33,.github/workflows/accessibility.yml,Keep,.github/workflows/pages.yml
+Expanded,34,.github/workflows/browser-matrix.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,35,.github/workflows/visual-regression.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,36,.github/workflows/package-smoke.yml,Keep,.github/workflows/pages.yml
+Expanded,37,.github/workflows/artifact-verification.yml,Keep,.github/workflows/release.yml
+Expanded,38,.github/workflows/preview.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,39,.github/workflows/live-smoke.yml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,40,AGENTS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,41,PROJECT_HANDOFF.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,42,.devcontainer/devcontainer.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,43,scripts/check.sh or scripts/check.py,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,44,"tests/fixtures/, tests/golden/",Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,45,"tests/contracts/, tests/migrations/",Keep,tests/contracts.test.mjs
+Expanded,46,"benchmarks/, docs/BASELINES.md",Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,47,.node-version or .nvmrc,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,48,.python-version,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,49,engines / packageManager in package.json,Keep,package.json
+Expanded,50,pnpm-workspace.yaml or npm workspaces,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,51,.changeset/config.json,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,52,.npmignore or files in package.json,Keep,package.json
+Expanded,53,py.typed,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,54,MANIFEST.in,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,55,constraints.txt,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,56,config/defaults.example.toml,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,57,.dockerignore,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,58,docs/ENVIRONMENT_MATRIX.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,59,docs/DISTRIBUTION.md,Keep,RELEASE.md
+Expanded,60,docs/VERSIONING.md,Keep,RELEASE.md
+Expanded,61,docs/RELEASE_CHECKLIST.md,Keep,RELEASE.md
+Expanded,62,docs/ROLLBACK.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,63,docs/DEPRECATIONS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,64,docs/VERIFICATION.md,Keep,RELEASE.md
+Expanded,65,scripts/check-release-assets.py,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,66,scripts/check-links.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,67,scripts/check-package-exports.mjs,Keep,tests/contracts.test.mjs
+Expanded,68,scripts/check-doc-examples.py,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,69,scripts/verify-live.mjs,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,70,docs/RELEASE_DOWNLOADS.md,Keep,RELEASE.md
+Expanded,71,docs/SECRETS_MANAGEMENT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,72,docs/PERMISSION_MATRIX.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,73,docs/NETWORK_BOUNDARIES.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,74,docs/LOGGING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,75,docs/SECURITY_DECISIONS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,76,docs/DEPENDENCY_POLICY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,77,docs/SECURITY_EXCEPTIONS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,78,docs/DATA_INVENTORY.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,79,docs/ABUSE_REPORTING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,80,docs/SERVICE_DEPENDENCIES.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,81,docs/MONITORING.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,82,docs/runbooks/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,83,public/.well-known/security.txt,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,84,.gitleaks.toml or equivalent scanner config,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,85,docs/KEYBOARD_SHORTCUTS.md,Keep,docs/ACCESSIBILITY.md
+Expanded,86,docs/EMPTY_ERROR_LOADING_STATES.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,87,docs/CONTENT_GUIDELINES.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,88,docs/ASSET_ALT_TEXT.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,89,docs/REDUCED_MOTION.md,Keep,docs/ACCESSIBILITY.md
+Expanded,90,docs/INTERACTION_GALLERY.md,Keep,index.html
+Expanded,91,playwright.config.ts or equivalent,Keep,tests/chromium.mjs
+Expanded,92,tests/a11y/,Keep,tests/chromium.mjs
+Expanded,93,tests/visual/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,94,tests/packaging/,Keep,tests/packages.mjs
+Expanded,95,tests/offline/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,96,tests/fixtures/README.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,97,migrations/ and migrations/README.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,98,examples/minimal/,Keep,specimen-tally/index.html
+Expanded,99,examples/integration/,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,100,docs/EXPORT_FORMATS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,101,docs/REPLICATION_PACKAGE.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,102,data/README.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,103,models/README.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,104,docs/RESOURCE_REQUIREMENTS.md,Not applicable,"No separate deliverable for this static, dependency-free component gallery"
+Expanded,105,docs/DESIGN_PROVENANCE.md,Keep,NOTICE.md
+Expanded,106,docs/PUBLICATION_STATUS.md,Keep,RELEASE.md
