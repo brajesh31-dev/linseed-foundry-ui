@@ -1,0 +1,9 @@
+# Linseed Foundry UI
+Original native workshop controls for a fixed allocation, tally and tolerance comparison. Demo values are not equipment inputs.
+
+- [Usage and package installation](README.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Accessibility](docs/ACCESSIBILITY.md)
+- [Allocation Balance](allocation-balance/README.md)
+- [Specimen Tally](specimen-tally/README.md)
+- [Tolerance Gauge](tolerance-gauge/README.md)
