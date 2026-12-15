@@ -3,7 +3,7 @@ import {spawnSync} from "node:child_process";
 import {mkdtempSync,writeFileSync,rmSync} from "node:fs";
 import {tmpdir} from "node:os";
 import {resolve,join} from "node:path";
-const all=["allocation-balance"];
+const all=["allocation-balance","specimen-tally","tolerance-gauge"];
 const call=(cmd,args,cwd)=>{
   const r=spawnSync(cmd,args,{cwd,encoding:"utf8"});
   if(r.status!==0)throw Error(r.stderr||r.stdout||String(r.error));
