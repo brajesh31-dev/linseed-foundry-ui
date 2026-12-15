@@ -1,0 +1,43 @@
+name: Verify tagged GitHub CDN delivery
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Published vMAJOR.MINOR.PATCH tag
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      TAG: ${{ inputs.tag }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          ref: refs/tags/${{ inputs.tag }}
+      - name: Compare published browser entry points with the release tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          [[ "$GITHUB_REPOSITORY" =~ ^brajesh31-dev/[a-z0-9-]+$ ]]
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json isDraft,isPrerelease --jq '(.isDraft or .isPrerelease) | not' | grep -qx true
+          test "$(git rev-parse HEAD)" = "$(gh api "repos/$GITHUB_REPOSITORY/commits/$TAG" --jq .sha)"
+          work="$(mktemp -d)"
+          trap 'rm -r -- "$work"' EXIT
+          git ls-files '*.js' -z > "$work/entries"
+          verified=0
+          while IFS= read -r -d '' entry; do
+            [[ "$entry" =~ ^[a-z0-9-]+(/[a-z0-9-]+)?\.js$ ]] || continue
+            curl --proto '=https' --tlsv1.2 --silent --show-error --fail --max-time 20 \
+              "https://cdn.jsdelivr.net/gh/$GITHUB_REPOSITORY@$TAG/$entry" --output "$work/entry"
+            cmp -- "$entry" "$work/entry"
+            printf '%s matches %s\n' "$entry" "$TAG"
+            verified=$((verified + 1))
+          done < "$work/entries"
+          test "$verified" -ge 2
