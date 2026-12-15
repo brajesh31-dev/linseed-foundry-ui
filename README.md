@@ -1,6 +1,6 @@
 # Linseed Foundry UI
 
-A workshop of browser-native controls and original brass, slate and oiled-wood artwork. Allocation Balance is available; the gallery identifies any future concepts separately.
+A workshop of browser-native controls and original brass, slate and oiled-wood artwork. Three components are available: Allocation Balance, Specimen Tally, and Tolerance Gauge. The illustrations do not run physical equipment.
 
 ## Run locally
 
@@ -25,6 +25,14 @@ Pinning a category preserves its weight. The edited category takes the desired a
 
 The native select, range and named Pin checkboxes provide a no-drag path. The brass rail also supports a captured pointer draft; release commits it and cancellation restores the prior range. Events are composed and bubbling: `linseed-input` for a draft, `linseed-allocation` for a committed edit or pin, and `linseed-cancel` for restoring a changed pointer draft. Each contains `{items,selected,total}`. Reduced motion keeps state and feedback without the balance travel.
 
+## Count specimens
+
+Import `./specimen-tally/specimen-tally.js` and add `<linseed-specimen-tally></linseed-specimen-tally>`. The native buttons record one `accepted`, `review` or `rejected` specimen. Assign `counts` to replace the baseline with three nonnegative integer counts (0–999), or read a defensive copy. `total` gives the sum. Undo restores the last recorded addition, retaining up to 100 local actions; programmatic baseline changes clear undo history. The user event `linseed-tally` contains `{counts,total,outcome,delta}` and is bubbling and composed. Programmatic `counts` and `undo()` are silent. [Standalone demo](./specimen-tally/).
+
+## Check a tolerance
+
+Import `./tolerance-gauge/tolerance-gauge.js` and add `<linseed-tolerance-gauge></linseed-tolerance-gauge>`. Set `values = {target,tolerance,reading}` in millimeters to two decimal places. Tolerance cannot be negative. The `result` property returns `{lower,upper,deviation,status}`, with status `below`, `within`, or `above`. The limits are inclusive, including when tolerance is zero. User edits emit bubbling and composed `linseed-tolerance` with `{values,result}`; programmatic changes do not. The diagram rescales to keep readings legible but the text retains exact limits. This is a range calculator, not a measuring device. [Standalone demo](./tolerance-gauge/).
+
 ## Verify
 
 ```sh
@@ -35,4 +43,4 @@ CHROME_PATH=/path/to/chromium npm run test:browser
 
 Install checks work on local tarballs without network access. No hosted release or registry publication is available.
 
-[Architecture](./docs/ARCHITECTURE.md) · [Project notice](./NOTICE.md) · [MIT license](./LICENSE)
+[Architecture](./docs/ARCHITECTURE.md) · [Accessibility](./docs/ACCESSIBILITY.md) · [Project notice](./NOTICE.md) · [MIT license](./LICENSE)
