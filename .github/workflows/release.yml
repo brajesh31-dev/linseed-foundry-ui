@@ -1,0 +1,68 @@
+name: Publish verified Linseed Foundry release
+on:
+  workflow_dispatch:
+    inputs:
+      expected_sha:
+        description: Full verified main commit
+        required: true
+        type: string
+permissions:
+  actions: read
+  contents: write
+  issues: read
+  pull-requests: read
+concurrency:
+  group: linseed-foundry-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'brajesh31-dev/linseed-foundry-ui' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      EXPECTED_SHA: ${{ inputs.expected_sha }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+      - name: Verify the exact candidate and live Pages
+        run: |
+          set -euo pipefail
+          [[ "$EXPECTED_SHA" =~ ^[a-f0-9]{40}$ ]]
+          test "$EXPECTED_SHA" = "$(git rev-parse HEAD)"
+          test "$EXPECTED_SHA" = "$(gh api "repos/$GITHUB_REPOSITORY/branches/main" --jq .commit.sha)"
+          gh api --paginate "repos/$GITHUB_REPOSITORY/branches?per_page=100" --jq '.[].name' | diff -u <(printf 'main\n') -
+          for queue in issues pulls; do
+            test -z "$(gh api --paginate "repos/$GITHUB_REPOSITORY/$queue?state=open&per_page=100" --jq '.[].number')"
+          done
+          for workflow in pages.yml codeql.yml content-security.yml; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/workflows/$workflow/runs?head_sha=$EXPECTED_SHA&event=push&status=success" --jq .total_count | grep -Eq '^[1-9][0-9]*$'
+          done
+          curl --fail --silent --show-error --max-time 25 "https://brajesh31-dev.github.io/linseed-foundry-ui/version.json?sha=$EXPECTED_SHA" |
+            jq -e --arg sha "$EXPECTED_SHA" '.sha==$sha'
+          npm test
+          npm run test:packages
+      - name: Pack and publish new release with exact checksums
+        run: |
+          set -euo pipefail
+          version="$(node -p 'require("./package.json").version')"
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          tag="v$version"
+          test -z "$(git ls-remote --tags origin "refs/tags/$tag")"
+          out="$RUNNER_TEMP/linseed-foundry-release"
+          mkdir "$out"
+          for d in . allocation-balance specimen-tally tolerance-gauge; do
+            test "$version" = "$(cd "$d" && node -p 'require("./package.json").version')"
+            (cd "$d" && npm pack --offline --ignore-scripts --pack-destination "$out")
+          done
+          test "$(find "$out" -name '*.tgz' | wc -l)" -eq 4
+          git archive --format=zip -o "$out/linseed-foundry-ui-$version-source.zip" --prefix="linseed-foundry-ui-$version/" "$EXPECTED_SHA"
+          (cd "$out" && sha256sum *.tgz *.zip > SHA256SUMS && sha256sum -c SHA256SUMS)
+          test "$EXPECTED_SHA" = "$(gh api "repos/$GITHUB_REPOSITORY/branches/main" --jq .commit.sha)"
+          gh release create "$tag" "$out"/* --target "$EXPECTED_SHA" --title "Linseed Foundry UI $tag" --notes-file CHANGELOG.md
+          test "$EXPECTED_SHA" = "$(gh api "repos/$GITHUB_REPOSITORY/commits/$tag" --jq .sha)"
+          test "$(gh release view "$tag" --json assets --jq '.assets|length')" = 6
