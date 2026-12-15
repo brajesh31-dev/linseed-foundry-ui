@@ -3,21 +3,29 @@ import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
 const root=new URL("../",import.meta.url);
 const read=f=>readFile(new URL(f,root),"utf8");
-test("gallery and standalone route use the same source without external assets",async()=>{
- const [gallery,demo]=await Promise.all(["index.html","allocation-balance/index.html"].map(read));
- for(const html of [gallery,demo]){
-  assert.match(html,/<linseed-allocation-balance\b/);
-  assert.doesNotMatch(html,/<(?:script|link)[^>]+(?:src|href)="https?:/i);
- }
- assert.match(gallery,/\.\/allocation-balance\/allocation-balance\.js/);
- assert.match(demo,/\.\/allocation-balance\.js/);
+const slugs=["allocation-balance","specimen-tally","tolerance-gauge"];
+test("actual gallery and isolated entries share the same module surfaces",async()=>{
+  const [gallery,entry]=await Promise.all(["index.html","linseed-foundry-ui.js"].map(read));
+  assert.match(gallery,/src="\.\/linseed-foundry-ui\.js"/);
+  for(const slug of slugs){
+    const demo=await read(slug+"/index.html");
+    assert.ok(demo.includes('src="./'+slug+'.js"'));
+    assert.ok(entry.includes('./'+slug+'/'+slug+'.js'));
+    for(const html of [gallery,demo]){
+      assert.ok(html.includes("<linseed-"+slug));
+      assert.doesNotMatch(html,/<(?:script|link)[^>]+(?:src|href)="https?:/i);
+    }
+  }
 });
-test("standalone and root export their runnable entry points and MIT license",async()=>{
- for(const dir of ["","allocation-balance/"]){
-  const pkg=JSON.parse(await read(dir+"package.json"));
-  assert.equal(pkg.dependencies,undefined);
-  assert.ok(pkg.files.includes(pkg.exports["."].slice(2)));
-  assert.match(await read(dir+pkg.exports["."]),/export class AllocationBalance/);
-  assert.equal(await read(dir+"LICENSE"),await read("LICENSE"));
- }
+test("umbrella and focused components export local, dependency-free MIT source",async()=>{
+  const license=await read("LICENSE");
+  for(const dir of ["",...slugs.map(s=>s+"/")]){
+    const pkg=JSON.parse(await read(dir+"package.json"));
+    assert.equal(pkg.dependencies,undefined);
+    for(const source of Object.values(pkg.exports)){
+      assert.ok(pkg.files.includes(source.slice(2)));
+      assert.match(await read(dir+source),/export /);
+    }
+    assert.equal(await read(dir+"LICENSE"),license);
+  }
 });
