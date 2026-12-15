@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/linseed-foundry-ui-allocation-balance",
+  "version": "1.0.0",
+  "description": "Exact 100% weighted allocation editor with pinned categories",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/linseed-foundry-ui.git",
+    "directory": "allocation-balance"
+  },
+  "exports": {
+    ".": "./allocation-balance.js"
+  },
+  "files": [
+    "allocation-balance.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  }
+}
