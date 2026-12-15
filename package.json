@@ -1,0 +1,13 @@
+{
+  "name": "@brajesh31-dev/linseed-foundry-ui",
+  "version": "1.0.0",
+  "description": "Browser-native allocation and workshop instruments with original linseed and brass artwork",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {"type":"git","url":"https://github.com/brajesh31-dev/linseed-foundry-ui.git"},
+  "exports": {".": "./allocation-balance/allocation-balance.js", "./allocation-balance": "./allocation-balance/allocation-balance.js"},
+  "files": ["allocation-balance/allocation-balance.js", "README.md", "LICENSE"],
+  "engines": {"node":">=22"},
+  "scripts": {"test":"node --test tests/*.test.mjs","test:browser":"node tests/chromium.mjs","test:packages":"node tests/packages.mjs"}
+}
