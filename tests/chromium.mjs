@@ -61,7 +61,7 @@ try{
     throw Error('Page never loaded: '+path);
   };
   await cdp('Runtime.enable');await open('/');
-  assert.equal(await run("!!document.querySelector('linseed-allocation-balance')?.shadowRoot"),true);
+  assert.equal(await run("['allocation-balance','specimen-tally','tolerance-gauge'].every(n=>!!document.querySelector('linseed-'+n)?.shadowRoot)"),true);
   await open('/allocation-balance/');
   await cdp('Page.bringToFront');await cdp('Emulation.setFocusEmulationEnabled',{enabled:true});
   const setup=`window.control=document.querySelector('linseed-allocation-balance');window.root=control.shadowRoot;
@@ -117,8 +117,86 @@ try{
     const {data}=await cdp('Page.captureScreenshot',{format:'png'});
     await import('node:fs/promises').then(fs=>fs.writeFile(process.env.SCREENSHOT,Buffer.from(data,'base64')));
   }
+  const tapAt=async ([x,y])=>{
+    await cdp('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y,id:0}]});
+    await cdp('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+    await delay(60);
+  };
+  const locate=`el=>(el.scrollIntoView({block:'center'}),[el.getBoundingClientRect().x+el.offsetWidth/2,el.getBoundingClientRect().y+el.offsetHeight/2])`;
+  await open('/specimen-tally/');
+  assert.equal(await run('!!customElements.get("linseed-specimen-tally")&&!customElements.get("linseed-allocation-balance")'),true);
+  await run(`window.tally=document.querySelector('linseed-specimen-tally');window.ts=tally.shadowRoot;
+    window.accept=ts.querySelector('[data-key=accepted]');window.review=ts.querySelector('[data-key=review]');
+    window.undo=ts.querySelector('.undo');window.tallyEvents=[];window.locate=${locate};
+    tally.addEventListener('linseed-tally',e=>tallyEvents.push([e.detail,e.bubbles,e.composed]));accept.focus();`);
+  assert.equal(await run('undo.disabled'),true);
+  await key(' ','Space',32);
+  assert.deepEqual(await run('tally.counts'),{accepted:1,review:0,rejected:0});
+  assert.match(await run('accept.getAttribute("aria-label")'),/1 recorded/);
+  await tapAt(await run('locate(review)'));
+  assert.deepEqual(await run('tally.counts'),{accepted:1,review:1,rejected:0});
+  await tapAt(await run('locate(undo)'));
+  assert.deepEqual(await run('tally.counts'),{accepted:1,review:0,rejected:0});
+  assert.deepEqual(await run('tallyEvents.map(([e,b,c])=>[e.outcome,e.delta,e.total,b,c])'),[
+   ['accepted',1,1,true,true],['review',1,2,true,true],['review',-1,1,true,true]
+  ]);
+  assert.equal(await run('ts.querySelector("[role=status]").value'),'Last review count undone.');
+  await run('tally.counts={accepted:999,review:3,rejected:4}');
+  assert.equal(await run('accept.disabled&&undo.disabled'),true);
+  assert.equal(await run('tallyEvents.length'),3);
+  assert.equal(await run('ts.getAnimations().length'),0);
+  assert.equal(await run('document.documentElement.scrollWidth<=innerWidth'),true);
+
+  await open('/tolerance-gauge/');
+  assert.equal(await run('!!customElements.get("linseed-tolerance-gauge")&&!customElements.get("linseed-specimen-tally")'),true);
+  await run(`window.gauge=document.querySelector('linseed-tolerance-gauge');window.gs=gauge.shadowRoot;
+    window.measureField=gs.querySelector('[name=reading]');window.gaugeEvents=[];
+    gauge.addEventListener('linseed-tolerance',e=>gaugeEvents.push([e.detail,e.bubbles,e.composed]));
+    gauge.values={target:3.3,tolerance:.1,reading:3.4};measureField.focus();`);
+  assert.deepEqual(await run('gauge.result'),{lower:3.2,upper:3.4,deviation:.1,status:'within'});
+  await key('ArrowUp','ArrowUp',38);await key('Tab','Tab',9);
+  assert.deepEqual(await run('gauge.result'),{lower:3.2,upper:3.4,deviation:.11,status:'above'});
+  assert.deepEqual(await run('gaugeEvents'),[[{values:{target:3.3,tolerance:.1,reading:3.41},result:{lower:3.2,upper:3.4,deviation:.11,status:'above'}},true,true]]);
+  assert.equal(await run('gs.querySelector("output").value'),'Above upper limit');
+  await run('gauge.values={target:-3.3,tolerance:.1,reading:-3.41}');
+  assert.equal(await run('gauge.result.status'),'below');
+  assert.equal(await run('gaugeEvents.length'),1);
+  assert.equal(await run('(getComputedStyle(gs.querySelector(".measure")).transform,gs.getAnimations().length)'),0);
+  assert.equal(await run('document.documentElement.scrollWidth<=innerWidth'),true);
+
+  await cdp('Emulation.setDeviceMetricsOverride',{width:1080,height:936,deviceScaleFactor:1,mobile:false});
+  await cdp('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'no-preference'}]});
+  await cdp('Emulation.setTouchEmulationEnabled',{enabled:false});
+  const photo=async n=>{
+    if(process.env.SCREENSHOT_DIR){
+      const {data}=await cdp('Page.captureScreenshot',{format:'png'});
+      await import('node:fs/promises').then(fs=>fs.writeFile(join(process.env.SCREENSHOT_DIR,n+".png"),Buffer.from(data,"base64")));
+    }
+  };
+  await open('/specimen-tally/');
+  const drop=await run(`(()=>{
+   const r=document.querySelector('linseed-specimen-tally').shadowRoot;
+   const stone=r.querySelector('.crystal'),ring=r.querySelector('.ripple');r.querySelector('[data-key=accepted]').click();
+   const a=stone.getAnimations().find(x=>!x.transitionProperty),b=ring.getAnimations()[0];if(!a||!b)return null;
+   a.pause();b.pause();a.currentTime=95;b.currentTime=95;
+   const moved=getComputedStyle(stone).transform,quiet=Number(getComputedStyle(ring).opacity);
+   b.currentTime=255;const ripple=Number(getComputedStyle(ring).opacity);
+   a.finish();b.finish();return {moved,quiet,ripple};
+  })()`);
+  assert.ok(drop&&drop.moved!=='none'&&drop.quiet===0&&drop.ripple>0);
+  await photo('linseed-tally');
+  await open('/tolerance-gauge/');
+  const travel=await run(`(()=>{
+   const gauge=document.querySelector('linseed-tolerance-gauge'),needle=gauge.shadowRoot.querySelector('.measure');
+   const read=()=>getComputedStyle(needle).transform;
+   const prior=read();gauge.values={target:50,tolerance:.25,reading:49.4};read();
+   const a=needle.getAnimations().find(x=>x.transitionProperty==='transform');if(!a)return null;
+   a.pause();a.currentTime=240;const between=read();a.finish();return [prior,between,read()];
+  })()`);
+  assert.equal(new Set(travel).size,3);
+  await photo('linseed-gauge');
   assert.deepEqual(exceptions,[]);
-  console.log('Verified actual gallery and isolated route, keyboard strict totals with pins, pointer previews and commits both desktop and touch, touch cancellation, and reduced motion.');
+  console.log('Verified actual gallery and isolated route, keyboard strict totals with pins, pointer previews and commits both desktop and touch, touch cancellation, specimen keyboard/touch and undo, exact tolerance edge behavior, helper animation, and reduced motion.');
 }finally{
   ws?.close();
   if(chrome.exitCode===null)chrome.kill();
