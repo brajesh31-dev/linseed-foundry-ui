@@ -20,3 +20,11 @@ test("deterministic allocation invariants hold for all selected positions and ma
   }
  }
 });
+
+const {toleranceResult}=await import("../tolerance-gauge/tolerance-gauge.js");
+test("hundredth-millimeter boundaries are exact, inclusive, and work below zero",()=>{
+ assert.deepEqual(toleranceResult({target:3.3,tolerance:.1,reading:3.4}),{lower:3.2,upper:3.4,deviation:.1,status:"within"});
+ assert.equal(toleranceResult({target:3.3,tolerance:.1,reading:3.41}).status,"above");
+ assert.equal(toleranceResult({target:-3.3,tolerance:.1,reading:-3.41}).status,"below");
+ assert.equal(toleranceResult({target:-3.3,tolerance:0,reading:-3.3}).status,"within");
+});
