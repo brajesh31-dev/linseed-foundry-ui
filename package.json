@@ -5,9 +5,30 @@
   "type": "module",
   "license": "MIT",
   "author": "Brajesh Kumar",
-  "repository": {"type":"git","url":"https://github.com/brajesh31-dev/linseed-foundry-ui.git"},
-  "exports": {".": "./allocation-balance/allocation-balance.js", "./allocation-balance": "./allocation-balance/allocation-balance.js"},
-  "files": ["allocation-balance/allocation-balance.js", "README.md", "LICENSE"],
-  "engines": {"node":">=22"},
-  "scripts": {"test":"node --test tests/*.test.mjs","test:browser":"node tests/chromium.mjs","test:packages":"node tests/packages.mjs"}
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/linseed-foundry-ui.git"
+  },
+  "exports": {
+    ".": "./linseed-foundry-ui.js",
+    "./allocation-balance": "./allocation-balance/allocation-balance.js",
+    "./specimen-tally": "./specimen-tally/specimen-tally.js",
+    "./tolerance-gauge": "./tolerance-gauge/tolerance-gauge.js"
+  },
+  "files": [
+    "linseed-foundry-ui.js",
+    "allocation-balance/allocation-balance.js",
+    "specimen-tally/specimen-tally.js",
+    "tolerance-gauge/tolerance-gauge.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/chromium.mjs",
+    "test:packages": "node tests/packages.mjs"
+  }
 }
